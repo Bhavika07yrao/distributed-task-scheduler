@@ -1,0 +1,30 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+    background-color: #f4f6f8;
+}
+
+h1 {
+    color: #2c3e50;
+}
+
+button {
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+#workers, #tasks, #logs {
+    padding: 10px;
+    background: white;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.worker {
+    margin: 5px 0;
+}
+
+.task {
+    margin: 5px 0;
+}
